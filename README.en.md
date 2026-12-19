@@ -1,40 +1,40 @@
-# Quantum Mechanics · Lecture Slides
+# Quantum Mechanics Lecture Slides
 
-[中文](README.md) | **English**
+**Da-Jian Zhang · Shandong University**
 
-Instructor: **Da-Jian Zhang** (Shandong University, China)
+Undergraduate quantum mechanics in 58 lectures across 10 chapters. Each lecture has an editable widescreen (16:9) PowerPoint deck. The slides are in Chinese, and the course website offers Chinese and English navigation.
 
-A complete set of undergraduate quantum mechanics lecture slides: **10 chapters, 58 lectures**, each an independent 16:9 PPT deck. Every lecture follows the same structure: *phenomenon-driven introduction → textbook derivation → case revisit → summary and exercises*.
+[Open the course viewer](https://zhangdajian-sdu.github.io/quantum-mechanics-slides/) · [Browse the PowerPoint files](slides/) · [Download the 2026 release](https://github.com/zhangdajian-sdu/quantum-mechanics-slides/releases/tag/v2026)
 
-**Course site (browse online & download)**: https://zhangdajian-sdu.github.io/quantum-mechanics-slides/
+[中文说明](README.md#中文说明)
 
-- Every lecture can be **flipped through online** — no download needed, with keyboard navigation and touch swipe on mobile
-- The corresponding `.pptx` files can also be downloaded directly
+## Choose a format
 
-## Repository layout
+- **Study online.** Select a lecture on the course site. Use the arrow keys on a computer or swipe on a phone to move between slides.
+- **Teach or adapt a lecture.** Download its `.pptx` from the site or open a chapter below. For example, [chapter 9, lecture 1](slides/ch9/ch9-s1.pptx) introduces identical particles.
+- **Download the full course.** The 2026 release includes separate PDF and PowerPoint archives. It is a dated snapshot. For revisions made after the release, use the files on the default branch.
 
-```
-slides/
-  ch1/   Historical background of quantum mechanics (5 lectures)
-  ch2/   Wave function and the Schrödinger equation (5 lectures)
-  ch3/   One-dimensional stationary problems (5 lectures)
-  ch4/   Observables and operators (9 lectures)
-  ch5/   Representations (4 lectures)
-  ch6/   Three-dimensional stationary problems (6 lectures)
-  ch7/   Approximation methods (8 lectures)
-  ch8/   Spin (6 lectures)
-  ch9/   Systems of identical particles (4 lectures)
-  ch10/  Scattering (6 lectures)
-docs/    Source of the GitHub Pages course site and the online slide viewer
-```
+## Chapter index
 
-Each lecture folder contains:
+| Chapter | Topic | 中文目录 | Lectures |
+| --- | --- | --- | ---: |
+| [1](slides/ch1/) | Historical background of quantum mechanics | 量子力学产生的历史背景 | 5 |
+| [2](slides/ch2/) | Wave function and the Schrödinger equation | 波函数与薛定谔方程 | 5 |
+| [3](slides/ch3/) | One-dimensional stationary problems | 一维定态问题 | 5 |
+| [4](slides/ch4/) | Observables and operators | 力学量与算符 | 9 |
+| [5](slides/ch5/) | Representations | 表象 | 4 |
+| [6](slides/ch6/) | Three-dimensional stationary problems | 三维定态问题 | 6 |
+| [7](slides/ch7/) | Approximation methods | 近似方法 | 8 |
+| [8](slides/ch8/) | Spin | 自旋 | 6 |
+| [9](slides/ch9/) | Systems of identical particles | 全同粒子体系 | 4 |
+| [10](slides/ch10/) | Scattering | 散射 | 6 |
 
-- `chN-sM.pptx` — the slide deck
-- `chN-sM.make_figures.py` — script that regenerates every figure in the deck (Python + matplotlib, fully reproducible)
+## Files and figure scripts
 
-## Usage & license
+Each chapter folder contains pairs of files. For example, [ch9-s1.pptx](slides/ch9/ch9-s1.pptx) is the lecture deck and [ch9-s1.make_figures.py](slides/ch9/ch9-s1.make_figures.py) contains plotting code for that lecture. The [course homepage](docs/index.html) and [viewer](docs/viewer/) are maintained under `docs/`.
 
-- The slides can be used for teaching or further editing as-is; all figures can be regenerated or modified with the accompanying scripts.
-- All content in this repository is released under **CC BY-SA 4.0**: you may freely share and adapt it, provided that you credit "Da-Jian Zhang (Shandong University)", indicate whether changes were made, and distribute adaptations under the same license. See [LICENSE](LICENSE) for the full text.
-- Issues and pull requests are welcome if you spot any mistakes.
+**You can view and edit the decks without Python.** To work with the plotting scripts, use Python with NumPy and Matplotlib. Some scripts also use SciPy. All 58 scripts import the original plotting helper `daimon_runtime`, which is absent from this repository. Running them in a fresh environment requires that helper or a local adaptation of the plotting setup. Check the output paths before running a script.
+
+## Credit and reuse
+
+The materials are available under [CC BY-SA 4.0](LICENSE). Credit **Da-Jian Zhang (Shandong University)**, indicate any changes, and distribute adaptations under the same license. For corrections, please include the chapter, lecture, and slide number in an issue or pull request.
